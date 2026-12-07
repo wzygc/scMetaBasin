@@ -1,0 +1,24 @@
+{
+  "package": "scmetabasin_extensions",
+  "version": "0.4.0.post8",
+  "release": "v0.4.0-ext8",
+  "archive": "scmetabasin_extensions_v0.4.0_ext8.zip",
+  "bundled_gat_weights_sha256": "2fc1f1cf4dcb69e29a885c5fd6d687d6a6e6f6bb9e6de08ba0095b298758b852",
+  "files": {
+    "LICENSE": "a26ed7033875eba87b15a745f8819bcee716788fafa62f39d281f94d7562ab16",
+    "README.md": "fa76778ab7d14b948e25da5b55979de6f4ea7c024951bb106cb36c5f34ab7871",
+    "gat_weights_dim32_seed42.npz": "2fc1f1cf4dcb69e29a885c5fd6d687d6a6e6f6bb9e6de08ba0095b298758b852",
+    "pyproject.toml": "d7b492a402a9e04f851f4e6f7778f192623b4182e9b6304805bbd874dfa418a2",
+    "scmetabasin_extensions/__init__.py": "91bdc5a7cda8559826d73fd5f702a68221f045f9fb30e85b6fa0b6a5c85b1253",
+    "scmetabasin_extensions/autok_stab5.py": "1aa58ede4f3aa5f6f6e8457e3e99ba8059d5e56d715dd2622d026400175e21a2",
+    "scmetabasin_extensions/cli_ext.py": "681841f1240ec83d37979631357ef67d9dcd71337e8643ee820e01e2579aa253",
+    "scmetabasin_extensions/data/gat_weights_dim32_seed42.npz": "2fc1f1cf4dcb69e29a885c5fd6d687d6a6e6f6bb9e6de08ba0095b298758b852",
+    "scmetabasin_extensions/export_qualifying.py": "23d4d1985ac5b72896258cba1b212295f963e1f2f8536ba6f88ca58709c3fb47",
+    "scmetabasin_extensions/fiveview_ann.py": "780e6f9644cc951e6858ecf0f81e0c4bfd879eb59c229d9067c93af51f43a5d7",
+    "scmetabasin_extensions/parallel_fit.py": "8d22c4e3785064972d8d416b58cfbacdb569045362cdd162ead9015db3da88b4",
+    "scmetabasin_extensions/preprocess.py": "c60aac691c9d8bf26a5055c3bbba667eec523b9c4e6f1fc46a0bcee6f1a14cee",
+    "scmetabasin_extensions/pure_order.py": "b645f540944b4bab6834208193ba26f62749091261106e8d77cc205d6009b43f",
+    "scmetabasin_extensions/solvers_uncapped.py": "049828aadabf5d7d446beecf7a6e94feebc88af62c5ae021b5582711fcb1328f",
+    "tests/test_extensions.py": "1f9bdd2708d113c2bb1f3c6ef6077303e26a66b75be853b0c651b2af1314620f"
+  }
+}

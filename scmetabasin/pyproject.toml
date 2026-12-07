@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scMetaBasin"
+version = "0.4.0"
+description = "Auditable meta-basin consensus and disagreement-atom localization for single-cell clustering"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.21", "pandas>=1.4", "scipy>=1.9", "scikit-learn>=1.1", "joblib>=1.1", "threadpoolctl>=3.0"]
+
+[project.scripts]
+scmetabasin = "scmetabasin.cli:main"
+scmetabasin-build-fiveview = "scmetabasin.fiveview:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+scmetabasin = ["VERSION.json"]
+
+[project.optional-dependencies]
+fiveview = ["torch>=2.0"]

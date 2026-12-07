@@ -1,0 +1,32 @@
+{
+  "name": "scMetaBasin",
+  "version": "0.4.0",
+  "date": "2026-11-28",
+  "r170b_reference_wheel_sha256": "a6bc4dc9c40b6005b51a96cff67bc2b266a4e2c0fe6932a7899737d657ce155e",
+  "algorithm_modules_byte_identical_to_r170b": true,
+  "status": "FROZEN_R170B_CORE_PACKAGED_V040",
+  "paper_defaults": {
+    "meta_threshold": 0.85,
+    "prevalence_gate": 0.2,
+    "prevalence_weight": 0.05,
+    "n_seeds": 100,
+    "min_basin_size": 5,
+    "consensus_quotient_max_atoms": 4096,
+    "autok_search_range": [
+      2,
+      19
+    ]
+  },
+  "verification": {
+    "pytest_passed": 69,
+    "subtests_passed": 15
+  },
+  "ground_truth_used_in_downstream_algorithm": false,
+  "scope_limit": "Archived aligned single-cell views and matched release checks. AutoK assumes separable structure and searches K >= 2; the result alone does not establish clusterability or biological validity.",
+  "fiveview": {
+    "requires_encoder": false,
+    "requires_expression_preprocessing": true,
+    "paper_parameters": "explicit frozen GAT arrays with corresponding archived inputs",
+    "default_attention_negative_slope": 0.3
+  }
+}

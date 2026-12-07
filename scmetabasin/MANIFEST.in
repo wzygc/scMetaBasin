@@ -1,0 +1,2 @@
+include CHANGELOG.md LICENSE_STATUS.md PROVENANCE.json requirements*-tested.txt
+recursive-include examples *.py

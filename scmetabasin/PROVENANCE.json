@@ -1,0 +1,189 @@
+{
+  "version": "0.4.0",
+  "date": "2026-11-28",
+  "r170b_reference_wheel_sha256": "a6bc4dc9c40b6005b51a96cff67bc2b266a4e2c0fe6932a7899737d657ce155e",
+  "algorithm_modules_byte_identical_to_r170b": true,
+  "historical_wheels": [
+    {
+      "version": "0.3.0",
+      "sha256_prefix": "701a57e1",
+      "role": "Historical manuscript attachment"
+    },
+    {
+      "version": "0.3.0",
+      "sha256": "a6bc4dc9c40b6005b51a96cff67bc2b266a4e2c0fe6932a7899737d657ce155e",
+      "role": "Frozen R170B development baseline"
+    }
+  ],
+  "release": "0.4.0 is the formal release of the R170B core under a unique version.",
+  "algorithm_module_sha256": {
+    "src/scmetabasin/__main__.py": "307299fda7b77d22c64cb51430ec75e5f59d78e9c948786afb3b2544fe45e4b7",
+    "src/scmetabasin/automatic.py": "1399ab245fca5462f29ab92aea96db2f6ab293414228dcb8e08ed428d3a9b1c5",
+    "src/scmetabasin/cli.py": "3a3afa76a1fad57cfdf6ace7d0d86253bb72eef302f2f73545c316d601276357",
+    "src/scmetabasin/clusterer.py": "44954b938e7e77a49e3dcb979f89a35a69c13cd21194669eeeb26ce896e4a697",
+    "src/scmetabasin/fiveview.py": "8c2d5447bc209ec71db6e835b94225d7a0fcd48f65d4eba0063874e066e88bd8",
+    "src/scmetabasin/io.py": "c3f8d8fb126983a797652614ddb8bc90a26aeb09aca71ba81a09c784ebb4d505",
+    "src/scmetabasin/result.py": "ff377e7da079ad037c3807ffd814b744b956cc6e81f1431f2efeb5feb7c0c990"
+  },
+  "init_change": "Only __version__ = '0.3.0' changed to __version__ = '0.4.0'.",
+  "verification": {
+    "wheel": {
+      "tests": {
+        "pytest_passed": 69,
+        "subtests_passed": 15
+      },
+      "preinstall_module_not_found": true,
+      "cli_help_exit_codes": [
+        0,
+        0
+      ],
+      "cli": {
+        "version": "0.4.0",
+        "byte_identical": true,
+        "sha256": "8785514d2f7c5ba36cc14ae5bb9b0d096bb5d33ed073419f7a78e6c345788ada"
+      },
+      "haber": {
+        "input_sha256": "46cb7628e82a88ab0661c647aa58faa46e557a4b4d4d478737f583d068f07089",
+        "default_fp16": "dbd70c981cfb81e5",
+        "estimated_K": 6,
+        "realized_K": 6,
+        "n_atoms": 31,
+        "selected_meta_id": 0,
+        "eligible_ids": [
+          0,
+          1
+        ],
+        "top_alternative": 1,
+        "partition_sha256": "6a49cf5f7d13e28a04aa7ed5855cbb52d3a19ee840bb905497a4df079e3267c9",
+        "files": {
+          "cell_ids.csv": "1c5266b9afd335cd2bcffbc8e1c374ea2eec5fea15b727b690fba64b96bc21c4",
+          "default_labels.csv": "a8807f293b012d595229c10cac771030f2f1ba9ac5cc30fd85271eb7c59ea522",
+          "meta_table.csv": "38c6474696195bc9f658b463ea6f0913aa166f8c8b1aa77ca93b1ca511da9156",
+          "all_meta_labels.npz": "2378671b4b82d0b51294ccb342ac973e3af316d461a5ddb37febf9d27fedbe52",
+          "atom_labels.csv": "a4828fca09f49c31983554a57ba84aa8673533a825829b22259b0a9c48066a82",
+          "disagreement_atoms_vs_top_alt.csv": "2854ac5b3b05a9459580f25a58da22171408f2b2872a3bf744bc10a8e173e0ca"
+        },
+        "byte_identical_artifacts": 6,
+        "disagreement_atoms": 16,
+        "disagreement_cells": 510
+      },
+      "sentinels": {
+        "Haber_Smart-seq2_fixed": {
+          "input_sha256": "ab60be7486e3e1ca989c3a5ce6317a8b8654a7039236efd996a3678b1ab0509d",
+          "sha256": "fd5b931753101c8c153b62cac315a59713b1db5e22945d7c0849d1cddf09cc90",
+          "realized_K": 9,
+          "byte_identical": true
+        },
+        "Haber_Smart-seq2_auto": {
+          "input_sha256": "ab60be7486e3e1ca989c3a5ce6317a8b8654a7039236efd996a3678b1ab0509d",
+          "sha256": "8785514d2f7c5ba36cc14ae5bb9b0d096bb5d33ed073419f7a78e6c345788ada",
+          "realized_K": 6,
+          "byte_identical": true
+        },
+        "Plasschaert_fixed": {
+          "input_sha256": "6725f994149c4cfd6bce05e30aedc58a2a8e265d1cefbbb450f39e764eb7f8fa",
+          "sha256": "edcd8793c7ffbdd54a7eb410766586bf6025a73f44424f091df00ba049fe4823",
+          "realized_K": 8,
+          "byte_identical": true
+        },
+        "Baron_human_fixed": {
+          "input_sha256": "ecac6decf50361df8fbe02d0039faa0be5ed84144353dd25cbb1a14d93013a7f",
+          "sha256": "70ff70d8765d0a7aca738594393e642b907a121505960c41af8cf2235cdf6b0a",
+          "realized_K": 14,
+          "byte_identical": true
+        },
+        "Baron_human_auto": {
+          "input_sha256": "ecac6decf50361df8fbe02d0039faa0be5ed84144353dd25cbb1a14d93013a7f",
+          "sha256": "653c4737cbb537dc1e060a17e9fb4cda8f2ee3ce8ea1a88bb8d16c32f23d98e6",
+          "realized_K": 18,
+          "byte_identical": true
+        },
+        "Young_auto": {
+          "input_sha256": "1843696ad6404fb3f4470232a03431be8ccfbe76d0ed5cf63b8d8ca7d96d9fd9",
+          "sha256": "527690d2076ea91810c7b967c8f1ff385f4898a933038dc71150832d8b9e1f55",
+          "realized_K": 12,
+          "byte_identical": true
+        }
+      }
+    },
+    "sdist": {
+      "tests": {
+        "pytest_passed": 69,
+        "subtests_passed": 15
+      },
+      "preinstall_module_not_found": true,
+      "cli_help_exit_codes": [
+        0,
+        0
+      ],
+      "cli": {
+        "version": "0.4.0",
+        "byte_identical": true,
+        "sha256": "8785514d2f7c5ba36cc14ae5bb9b0d096bb5d33ed073419f7a78e6c345788ada"
+      },
+      "haber": {
+        "input_sha256": "46cb7628e82a88ab0661c647aa58faa46e557a4b4d4d478737f583d068f07089",
+        "default_fp16": "dbd70c981cfb81e5",
+        "estimated_K": 6,
+        "realized_K": 6,
+        "n_atoms": 31,
+        "selected_meta_id": 0,
+        "eligible_ids": [
+          0,
+          1
+        ],
+        "top_alternative": 1,
+        "partition_sha256": "6a49cf5f7d13e28a04aa7ed5855cbb52d3a19ee840bb905497a4df079e3267c9",
+        "files": {
+          "cell_ids.csv": "1c5266b9afd335cd2bcffbc8e1c374ea2eec5fea15b727b690fba64b96bc21c4",
+          "default_labels.csv": "a8807f293b012d595229c10cac771030f2f1ba9ac5cc30fd85271eb7c59ea522",
+          "meta_table.csv": "38c6474696195bc9f658b463ea6f0913aa166f8c8b1aa77ca93b1ca511da9156",
+          "all_meta_labels.npz": "2378671b4b82d0b51294ccb342ac973e3af316d461a5ddb37febf9d27fedbe52",
+          "atom_labels.csv": "a4828fca09f49c31983554a57ba84aa8673533a825829b22259b0a9c48066a82",
+          "disagreement_atoms_vs_top_alt.csv": "2854ac5b3b05a9459580f25a58da22171408f2b2872a3bf744bc10a8e173e0ca"
+        },
+        "byte_identical_artifacts": 6,
+        "disagreement_atoms": 16,
+        "disagreement_cells": 510
+      },
+      "sentinels": {
+        "Haber_Smart-seq2_fixed": {
+          "input_sha256": "ab60be7486e3e1ca989c3a5ce6317a8b8654a7039236efd996a3678b1ab0509d",
+          "sha256": "fd5b931753101c8c153b62cac315a59713b1db5e22945d7c0849d1cddf09cc90",
+          "realized_K": 9,
+          "byte_identical": true
+        },
+        "Haber_Smart-seq2_auto": {
+          "input_sha256": "ab60be7486e3e1ca989c3a5ce6317a8b8654a7039236efd996a3678b1ab0509d",
+          "sha256": "8785514d2f7c5ba36cc14ae5bb9b0d096bb5d33ed073419f7a78e6c345788ada",
+          "realized_K": 6,
+          "byte_identical": true
+        },
+        "Plasschaert_fixed": {
+          "input_sha256": "6725f994149c4cfd6bce05e30aedc58a2a8e265d1cefbbb450f39e764eb7f8fa",
+          "sha256": "edcd8793c7ffbdd54a7eb410766586bf6025a73f44424f091df00ba049fe4823",
+          "realized_K": 8,
+          "byte_identical": true
+        },
+        "Baron_human_fixed": {
+          "input_sha256": "ecac6decf50361df8fbe02d0039faa0be5ed84144353dd25cbb1a14d93013a7f",
+          "sha256": "70ff70d8765d0a7aca738594393e642b907a121505960c41af8cf2235cdf6b0a",
+          "realized_K": 14,
+          "byte_identical": true
+        },
+        "Baron_human_auto": {
+          "input_sha256": "ecac6decf50361df8fbe02d0039faa0be5ed84144353dd25cbb1a14d93013a7f",
+          "sha256": "653c4737cbb537dc1e060a17e9fb4cda8f2ee3ce8ea1a88bb8d16c32f23d98e6",
+          "realized_K": 18,
+          "byte_identical": true
+        },
+        "Young_auto": {
+          "input_sha256": "1843696ad6404fb3f4470232a03431be8ccfbe76d0ed5cf63b8d8ca7d96d9fd9",
+          "sha256": "527690d2076ea91810c7b967c8f1ff385f4898a933038dc71150832d8b9e1f55",
+          "realized_K": 12,
+          "byte_identical": true
+        }
+      }
+    }
+  }
+}
